@@ -1,0 +1,9 @@
+.img-container--sm {
+  width: 100px;
+}
+.img-container--md {
+  width: 200px;
+}
+.img-container--lg {
+  width: 400px;
+}
